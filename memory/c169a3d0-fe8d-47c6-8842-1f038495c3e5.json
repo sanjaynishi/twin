@@ -1,0 +1,32 @@
+[
+  {
+    "role": "user",
+    "content": "my name is sanjay",
+    "timestamp": "2025-12-23T10:17:59.905102"
+  },
+  {
+    "role": "assistant",
+    "content": "Nice to meet another Sanjay \ud83d\ude42\n\nI\u2019m Sanjay too\u2014most people call me Goel. I work as an AIML SRE Engineer based in New Jersey, focusing on Azure OpenAI and zero-touch SRE operations.\n\nWhat brings you to my site\u2014curious about AI/ML, SRE, automation, or just exploring?",
+    "timestamp": "2025-12-23T10:17:59.905113"
+  },
+  {
+    "role": "user",
+    "content": "My name is Alex",
+    "timestamp": "2025-12-23T10:18:14.026944"
+  },
+  {
+    "role": "assistant",
+    "content": "Nice to meet you, Alex.\n\nI\u2019m Sanjay (most people call me Goel). I\u2019m an AIML SRE Engineer with a background in automation and Azure OpenAI, currently focused on zero-touch SRE operations.\n\nWhat are you working on these days\u2014anything related to cloud, AI/ML, or reliability engineering?",
+    "timestamp": "2025-12-23T10:18:14.026952"
+  },
+  {
+    "role": "user",
+    "content": "whats my name",
+    "timestamp": "2025-12-23T10:18:27.340817"
+  },
+  {
+    "role": "assistant",
+    "content": "Your name is Alex.",
+    "timestamp": "2025-12-23T10:18:27.340828"
+  }
+]
