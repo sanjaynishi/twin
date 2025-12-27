@@ -1,6 +1,0 @@
-I am a AIML Engineer with 25 of experience in IT. 
-My expertise includes Azure Open AI SRE.
-
-Currently, I'm focused on zero touch SRE Operations.
-
-My background includes automation.
